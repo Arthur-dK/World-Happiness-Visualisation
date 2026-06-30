@@ -4,14 +4,14 @@ An interactive data story exploring what drives national happiness, built from t
 
 The notebook "world_happiness_analysis.ipynb" contains the full story, all visualisations used in the proper context and description, and justifications for all design choices made to facilitate it. It is located in the 'notebooks' folder.
 
-> University project — Information Presentation & Visualisation (AE2)
+> University project - Information Presentation & Visualisation (AE2)
 
 ## Highlights
 
-- **5 interactive visualisations** — choropleth world map, feature-importance charts, time-series with regional comparison, GDP scatter plot, and a causal comparison chart
-- **User-tested design** — iterated based on feedback from lay and technical audiences
-- **Reproducible pipeline** — shared data-prep module with automated tests
-- **Tech stack** — Python, Pandas, Altair, scikit-learn, Plotly, Seaborn
+- **5 interactive visualisations** - choropleth world map, feature-importance charts, time-series with regional comparison, GDP scatter plot, and a causal comparison chart
+- **User-tested design** - iterated based on feedback from lay and technical audiences
+- **Reproducible pipeline** - shared data-prep module with automated tests
+- **Tech stack** - Python, Pandas, Altair, scikit-learn, Plotly, Seaborn
 
 ## Visualisations
 
@@ -68,7 +68,7 @@ pytest
 ```
 world-happiness-visualisation/
 ├── .github/workflows/ci.yml   # Automated tests on push
-├── data/                      # Raw CSVs (not committed — download from Kaggle)
+├── data/                      # Raw CSVs (not committed - download from Kaggle)
 │   └── README.md
 ├── notebooks/
 │   └── world_happiness_analysis.ipynb
@@ -89,16 +89,16 @@ world-happiness-visualisation/
 
 - Wealth correlates with happiness, but the relationship plateaus at higher GDP levels.
 - Social support, health, freedom, and trust contribute strongly to life satisfaction.
-- Combined social factors can predict happiness as well as — or better than — GDP alone.
+- Combined social factors can predict happiness as well as - or better than - GDP alone.
 - Correlation does not imply causation: economic prosperity and wellbeing likely reinforce each other.
 
 ## Methodology
 
-1. **Data preparation** — Harmonised five yearly datasets with inconsistent column names into a single panel (2015–2019).
-2. **Feature engineering** — Added continent `region` and a `Combined Factors` score (sum of non-GDP wellbeing drivers).
-3. **Modelling** — Random forest regression with permutation importance to rank predictors.
-4. **Visualisation** — Altair for interactive charts; design choices documented in the notebook.
-5. **User testing** — Two rounds of feedback informed interactivity cues, typography, and the final narrative arc.
+1. **Data preparation** - Harmonised five yearly datasets with inconsistent column names into a single panel (2015–2019).
+2. **Feature engineering** - Added continent `region` and a `Combined Factors` score (sum of non-GDP wellbeing drivers).
+3. **Modelling** - Random forest regression with permutation importance to rank predictors.
+4. **Visualisation** - Altair for interactive charts; design choices documented in the notebook.
+5. **User testing** - Two rounds of feedback informed interactivity cues, typography, and the final narrative arc.
 
 ## Licence
 
