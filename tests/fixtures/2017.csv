@@ -1,0 +1,3 @@
+Country,Happiness.Rank,Happiness.Score,Whisker.high,Whisker.low,Economy..GDP.per.Capita.,Family,Health..Life.Expectancy.,Freedom,Generosity,Trust..Government.Corruption.,Dystopia.Residual
+Norway,1,7.537,7.650,7.424,1.616,1.533,0.796,0.745,0.362,0.316,2.277
+Denmark,2,7.522,7.582,7.462,1.325,1.361,0.874,0.649,0.341,0.484,2.488

@@ -1,0 +1,3 @@
+Country,Region,Happiness Rank,Happiness Score,Lower Confidence Interval,Upper Confidence Interval,Economy (GDP per Capita),Family,Health (Life Expectancy),Freedom,Trust (Government Corruption),Generosity,Dystopia Residual
+Denmark,Western Europe,1,7.526,7.460,7.592,1.32548,1.36058,0.87464,0.64938,0.48357,0.34139,2.49101
+Norway,Western Europe,2,7.504,7.444,7.564,1.45900,1.33095,0.88521,0.66973,0.36503,0.34699,2.44653

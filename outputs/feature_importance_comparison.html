@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.1.0"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "layer": [{"data": {"name": "data-b3417fc4dac13d83eac401e5455ec28f"}, "mark": {"type": "bar"}, "encoding": {"color": {"condition": {"test": "(datum.Feature === 'GDP per capita')", "value": "#708f00"}, "value": "green"}, "tooltip": [{"field": "Feature", "type": "nominal"}, {"field": "Method", "type": "nominal"}, {"field": "Importance", "format": ".3f", "title": "Importance Score", "type": "quantitative"}], "x": {"field": "Importance", "scale": {"domain": [0.6, 0.75]}, "title": "Importance Score", "type": "quantitative"}, "y": {"field": "Feature", "sort": {"field": "Importance", "op": "max", "order": "descending"}, "title": "Feature", "type": "nominal"}}, "name": "view_0afba50bb6f7af3c_0", "title": "Factors that relate to Happiness Score"}, {"data": {"name": "data-f6ceec6ae31c53f8b335a774c60bc045"}, "mark": {"type": "text", "align": "left", "baseline": "middle", "color": "black", "dx": 5, "fontSize": 12, "fontWeight": "bold"}, "encoding": {"text": {"field": "Text", "type": "nominal"}, "x": {"field": "Importance", "type": "quantitative"}, "y": {"field": "Feature", "sort": {"field": "Importance", "op": "max", "order": "descending"}, "type": "nominal"}}}], "height": 300, "padding": {"left": 10, "right": 10, "top": 10, "bottom": 10}, "params": [{"name": "param_1e9efca18e7a2868", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales", "views": ["view_0afba50bb6f7af3c_0"]}], "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json", "datasets": {"data-b3417fc4dac13d83eac401e5455ec28f": [{"Feature": "Combined Factors", "Importance": 0.6802171454245102, "Method": "Permutation Importance"}, {"Feature": "GDP per capita", "Importance": 0.6704589776772119, "Method": "Permutation Importance"}], "data-f6ceec6ae31c53f8b335a774c60bc045": [{"Importance": 0.68, "Feature": "GDP per capita", "Text": "X-axis zoomed in by x5 \ud83d\udd0d"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
